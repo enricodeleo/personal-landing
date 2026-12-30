@@ -7,10 +7,10 @@ locale: en
 schemaType: WebPage
 changefreq: yearly
 priority: 0.3
-dateModified: '2026-05-17'
+dateModified: '2026-12-30'
 ---
 
-**Last updated: January 2026**
+**Last updated: December 2026**
 
 This Privacy Policy explains how personal data is processed when users visit **enricodeleo.com**.
 
@@ -64,7 +64,7 @@ Disqus may also install cookies and tracking technologies, including third-party
 
 ### 3.2 User requests and follow-up contact
 
-**Purpose:** respond to requests, questions, or contact requests sent through the AI chat or other channels available on the website.
+**Purpose:** respond to requests, questions, or contact requests sent through the contact form, the AI chat, or other channels available on the website.
 
 **Legal basis:** pre-contractual measures or the user's request.
 
@@ -165,7 +165,7 @@ Some providers may process data outside the European Economic Area. In such case
 Data is retained only for as long as necessary for the stated purposes, in the controller's technical systems and with third-party providers.
 
 - **Browsing data/logs:** for the time necessary to ensure security and technical management.
-- **Contact data collected through chat:** for the time necessary to handle the request and related follow-up.
+- **Contact data collected through the contact form or chat:** for the time necessary to handle the request and related follow-up.
 - **Newsletter data:** until consent is withdrawn, unsubscribe, or deletion is requested.
 - **Analytics data:** according to the settings of the services used and only after consent.
 

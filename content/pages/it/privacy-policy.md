@@ -7,10 +7,10 @@ locale: it
 schemaType: WebPage
 changefreq: yearly
 priority: 0.3
-dateModified: '2026-05-17'
+dateModified: '2026-12-30'
 ---
 
-**Ultimo aggiornamento: gennaio 2026**
+**Ultimo aggiornamento: dicembre 2026**
 
 Questa Privacy Policy descrive come vengono trattati i dati personali degli utenti che visitano **enricodeleo.com**.
 
@@ -64,7 +64,7 @@ Disqus può inoltre installare cookie e strumenti di tracciamento, anche di terz
 
 ### 3.2 Gestione di richieste dell'utente e ricontatto
 
-**Finalità:** rispondere a richieste, domande o richieste di ricontatto inviate tramite chat AI o altri canali presenti sul sito.
+**Finalità:** rispondere a richieste, domande o richieste di ricontatto inviate tramite modulo di contatto, chat AI o altri canali presenti sul sito.
 
 **Base giuridica:** esecuzione di misure precontrattuali o richiesta dell'utente.
 
@@ -165,7 +165,7 @@ Alcuni fornitori possono trattare dati anche al di fuori dello Spazio Economico 
 I dati sono conservati per il tempo strettamente necessario alle finalità indicate, nei sistemi tecnici del titolare e presso fornitori terzi.
 
 - **Dati di navigazione/log:** per il tempo necessario a garantire sicurezza e gestione tecnica.
-- **Contatti raccolti via chat:** per il tempo necessario a gestire la richiesta e i successivi scambi correlati.
+- **Contatti raccolti via modulo di contatto o chat:** per il tempo necessario a gestire la richiesta e i successivi scambi correlati.
 - **Newsletter:** fino alla revoca del consenso, disiscrizione o richiesta di cancellazione.
 - **Dati analytics:** secondo le impostazioni dei servizi utilizzati e comunque solo previo consenso.
 

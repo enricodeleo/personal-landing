@@ -16,6 +16,8 @@
               :show="show"
               :request-id="requestId"
               :locale="locale"
+              :submitting="submitting"
+              :failed="failed"
               @close="handleClose"
               @submit="handleSubmit"
             />
@@ -39,6 +41,14 @@ const props = defineProps({
   locale: {
     type: String,
     default: 'it'
+  },
+  submitting: {
+    type: Boolean,
+    default: false
+  },
+  failed: {
+    type: Boolean,
+    default: false
   }
 })
 

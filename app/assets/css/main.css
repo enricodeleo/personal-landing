@@ -188,6 +188,17 @@
   padding-bottom: 0;
 }
 
+.home-page blockquote a {
+  font-weight: 700;
+  text-decoration-line: underline;
+  text-underline-offset: 4px;
+}
+
+.home-page .contact-form {
+  margin-top: 2rem;
+  margin-bottom: 3rem;
+}
+
 .home-page .newsletter-form {
   margin-top: 3rem;
   margin-bottom: 3rem;

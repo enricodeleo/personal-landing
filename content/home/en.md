@@ -6,7 +6,7 @@ locale: en
 schemaType: ProfilePage
 changefreq: monthly
 priority: 1
-dateModified: '2026-05-17'
+dateModified: '2026-12-30'
 ---
 
 # Fractional CTO & AI Solutions Architect
@@ -25,11 +25,11 @@ I have led technology teams across fintech, retail, media, and logistics, workin
 - **AI / LLM Integration** - RAG chatbots, autonomous agents, predictive analysis.
 - **Tech Coaching & Workshops** - training on AI, product-led growth, and agile best practices.
 
-> I put my **intellectual capital** and reputation on the line as much as your budget. I keep **1 slot per quarter** available: if you are aiming for the next level, get in touch.
+> I put my **intellectual capital** and reputation on the line as much as your budget. I keep **1 slot per quarter** available: if you are aiming for the next level, [get in touch](#contact).
 
 As a **Fractional CTO**, I provide flexible, strategic technology leadership without adding full-time headcount. This gives you access to senior expertise to guide critical projects, build strong teams, and scale digital infrastructure efficiently. I work side by side with founders and C-level teams to align technology decisions with KPIs, **accelerating time to market** and reducing growth risk.
 
-::NewsletterForm{locale="en" class="mt-8"}
+::ContactForm{locale="en"}
 ::
 
 I am based **in Rome**, at the center of a growing technology and entrepreneurial ecosystem. I work with startups and companies around the world, with distributed teams from China to South America. My location lets me support teams both on site, actively participating in the capital's tech scene, and remotely, with maximum operational flexibility.
@@ -37,3 +37,6 @@ I am based **in Rome**, at the center of a growing technology and entrepreneuria
 I also share my experience through tailored training programs on **digital marketing**, **UI/UX**, **coding**, and **agile project management**, helping companies and young talent grow in a constantly evolving digital ecosystem.
 
 I co-founded **Traction** and **AutoCust** - two initiatives focused on changing how companies interact with customers and optimize marketing processes.
+
+::NewsletterForm{locale="en" class="mt-8"}
+::
