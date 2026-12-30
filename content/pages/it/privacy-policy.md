@@ -92,6 +92,8 @@ Non vengono inviate comunicazioni di natura commerciale o promozionale senza con
 
 Il sito include una funzionalità di **chat AI**. L'utente può scegliere di interagire liberamente con la chat e il contenuto della conversazione può essere trattato per fornire le risposte richieste.
 
+Il servizio di chat è fornito da **Traction Group s.r.l.** (P. IVA 16409061005), società di cui Enrico Deleo è co-fondatore. I messaggi inviati in chat vengono trasmessi ai suoi sistemi. Informazioni: [Privacy Policy di Traction Group](https://www.iubenda.com/privacy-policy/27634826)
+
 Solo quando il contesto lo rende pertinente, la chat può chiedere all'utente se desidera essere ricontattato. In tal caso, l'utente può scegliere di fornire nome, email e/o numero di telefono.
 
 - Il conferimento è facoltativo.

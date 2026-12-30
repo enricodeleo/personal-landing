@@ -75,7 +75,7 @@ system needs to represent his opinions or judgment, not just his technical outpu
 ## Featured Articles — Technical (blog.enricodeleo.com)
 - [GitIngest: repository GitHub in testo per LLM](https://blog.enricodeleo.com/git-ingest-trasforma-repository-github-in-testo-per-llm): How GitIngest converts GitHub repositories into LLM-readable text to support code analysis, debugging, and automated documentation generation.
 - [NanoPi R76S router tuning with OpenWrt](https://blog.enricodeleo.com/nanopi-r76s-router-2-5gbps-performance-speed-boost): Tuning a NanoPi R76S (Rockchip RK3576) router from 600 Mbps to 2+ Gbps real throughput with OpenWrt, covering IRQ affinity, RPS/XPS, and CPU governor settings.
-- [AISA: AI sales assistant](https://blog.enricodeleo.com/aisa-assistente-vendite-ai): Enrico's AI-based sales assistant project, designed to converse with customers and increase e-commerce conversion rates.
+- [AISA: AI sales assistant](https://blog.enricodeleo.com/aisa-assistente-vendite-ai): AI-based sales assistant designed and built by Enrico Deleo and owned by Traction Group, the company he co-founded. Designed to converse with customers and increase e-commerce conversion rates.
 - [WooCommerce Agos payment gateway](https://blog.enricodeleo.com/woocommerce-agos-payment-gateway-integra-pagamenti-rateali-nel-tuo-e-commerce): Integrating Agos installment payments into a WooCommerce store.
 - [WordPress to headless: eight years later](https://blog.enricodeleo.com/otto-anni-dopo-dallarchitettura-wordpress-al-boom-dei-siti-headless): A retrospective on the evolution of WordPress applications from 2016 to 2024 and the shift toward headless sites built with Nuxt.
 

@@ -22,7 +22,7 @@ I have led technology teams across fintech, retail, media, and logistics, workin
 ### What you get when we work together
 
 - **Fractional CTO** - technical governance, evolutionary roadmaps, cloud scaling & DevOps.
-- **AI / LLM Integration** - RAG chatbots, autonomous agents, predictive analysis.
+- **AI / LLM Integration** - RAG chatbots, autonomous agents, predictive analysis. I designed and built the chat assistant on this site.
 - **Tech Coaching & Workshops** - training on AI, product-led growth, and agile best practices.
 
 > I put my **intellectual capital** and reputation on the line as much as your budget. I keep **1 slot per quarter** available: if you are aiming for the next level, [get in touch](#contact).
