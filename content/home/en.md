@@ -25,6 +25,8 @@ I have led technology teams across fintech, retail, media, and logistics, workin
 - **AI / LLM Integration** - RAG chatbots, autonomous agents, predictive analysis.
 - **Tech Coaching & Workshops** - training on AI, product-led growth, and agile best practices.
 
+I designed and built the chat assistant on this site.
+
 > I put my **intellectual capital** and reputation on the line as much as your budget. I keep **1 slot per quarter** available: if you are aiming for the next level, [get in touch](#contact).
 
 As a **Fractional CTO**, I provide flexible, strategic technology leadership without adding full-time headcount. This gives you access to senior expertise to guide critical projects, build strong teams, and scale digital infrastructure efficiently. I work side by side with founders and C-level teams to align technology decisions with KPIs, **accelerating time to market** and reducing growth risk.

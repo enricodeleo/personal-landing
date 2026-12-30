@@ -39,7 +39,7 @@ Contact:
 ## Featured Articles — Technical
 - [GitIngest: repository GitHub in testo per LLM](https://blog.enricodeleo.com/git-ingest-trasforma-repository-github-in-testo-per-llm): How GitIngest converts GitHub repos into LLM-readable text for code analysis, debugging, and documentation.
 - [NanoPi R76S router tuning with OpenWrt](https://blog.enricodeleo.com/nanopi-r76s-router-2-5gbps-performance-speed-boost): Tuning a NanoPi R76S router from 600 Mbps to 2+ Gbps with OpenWrt (IRQ, RPS/XPS, CPU governor).
-- [AISA: AI sales assistant](https://blog.enricodeleo.com/aisa-assistente-vendite-ai): An AI-based sales assistant built to increase e-commerce conversions.
+- [AISA: AI sales assistant](https://blog.enricodeleo.com/aisa-assistente-vendite-ai): An AI-based sales assistant designed and built by Enrico Deleo, owned by Traction Group, made to increase e-commerce conversions.
 
 ## Optional
 - [Blog](https://blog.enricodeleo.com/): Full archive of articles and insights on technology, product, and AI topics.

@@ -92,6 +92,8 @@ Commercial or promotional communications are not sent without consent.
 
 The website includes an **AI chat** feature. Users may choose to interact with the chat, and the conversation content may be processed to provide the requested answers.
 
+The chat service is provided by **Traction Group s.r.l.** (Italian VAT no. 16409061005), a company co-founded by Enrico Deleo. Messages sent in the chat are transmitted to its systems. Information: [Traction Group Privacy Policy](https://www.iubenda.com/privacy-policy/27634826)
+
 Only when relevant, the chat may ask whether the user wants to be contacted. In that case, the user may choose to provide name, email, and/or phone number.
 
 - Providing contact data is optional.
