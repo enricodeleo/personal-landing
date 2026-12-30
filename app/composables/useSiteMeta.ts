@@ -29,5 +29,20 @@ export const useSiteMeta = () => {
       { '@type': 'Organization', name: 'Traction Group', url: 'https://www.tractiongroup.it/' },
       { '@type': 'Organization', name: 'AutoCust', url: 'https://www.autocust.it/' },
     ],
+    subjectOf: [
+      {
+        '@type': 'ScholarlyArticle',
+        '@id': 'https://doi.org/10.7433/s131.2026.12',
+        headline: 'Born Ready, not born governed: AI Readiness and the governance challenge of AI-native firms',
+        url: 'https://doi.org/10.7433/s131.2026.12',
+        datePublished: '2026-12-29',
+        inLanguage: 'en',
+        author: [
+          { '@type': 'Person', name: 'Maria Cristina Longo' },
+          { '@type': 'Person', name: 'Rosario Faraci' },
+        ],
+        isPartOf: { '@type': 'Periodical', name: 'Sinergie Italian Journal of Management' },
+      },
+    ],
   }
 }

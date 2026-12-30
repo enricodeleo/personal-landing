@@ -37,7 +37,7 @@ const props = defineProps<{
 }>()
 const locale = computed(() => props.locale)
 
-const { siteUrl, siteName, personGivenName, personFamilyName, ogImage, profileImage, sameAs, worksFor } = useSiteMeta()
+const { siteUrl, siteName, personGivenName, personFamilyName, ogImage, profileImage, sameAs, worksFor, subjectOf } = useSiteMeta()
 
 const { data: page } = await useAsyncData(
   () => `home-page-${props.locale}`,
@@ -115,6 +115,7 @@ useJsonLd(() => ({
       description: pageDescription.value,
       sameAs,
       worksFor,
+      subjectOf,
       knowsAbout: [
         'Large Language Models',
         'AI strategy',

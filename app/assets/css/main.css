@@ -188,6 +188,7 @@
   padding-bottom: 0;
 }
 
+.home-page h3 + p a,
 .home-page blockquote a {
   font-weight: 700;
   text-decoration-line: underline;
