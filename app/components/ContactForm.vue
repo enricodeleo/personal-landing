@@ -4,7 +4,7 @@
     <p>{{ labels.intro }}</p>
 
     <!-- Without a webhook the form could not deliver anything, so offer email instead -->
-    <a v-if="!webhookUrl" :href="mailtoUrl" :class="buttonClass">{{ labels.emailInstead }}</a>
+    <a v-if="!webhookUrl" :href="mailtoUrl" :class="buttonClass">{{ labels.emailButton }}</a>
 
     <div
       v-else-if="state === 'success'"
@@ -127,6 +127,7 @@ const labels = computed(() => props.locale === 'en'
       successBody: 'I will reply to the email address you provided.',
       serverError: 'Your request was not sent. What you wrote is still here: try again, or',
       emailInstead: 'write to me by email',
+      emailButton: 'Write to me by email',
       emailSubject: 'Project request',
       required: 'Fill in this field',
       invalidEmail: 'Enter a valid email address',
@@ -155,6 +156,7 @@ const labels = computed(() => props.locale === 'en'
       successBody: 'Ti rispondo all\'indirizzo email che hai indicato.',
       serverError: 'La richiesta non è partita. Quello che hai scritto è ancora qui: riprova, oppure',
       emailInstead: 'scrivimi via email',
+      emailButton: 'Scrivimi via email',
       emailSubject: 'Richiesta per un progetto',
       required: 'Compila questo campo',
       invalidEmail: 'Inserisci un indirizzo email valido',
