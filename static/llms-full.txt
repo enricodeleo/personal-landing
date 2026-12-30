@@ -67,6 +67,11 @@ system needs to represent his opinions or judgment, not just his technical outpu
 - [Velocità senza giudizio](https://blog.enricodeleo.com/velocita-senza-giudizio): Opinion piece arguing that vibe coding didn't invent bad code — it just removed the friction, and speed without evaluation time only produces faster mistakes.
 - [Il CMS in C che non ho mai scritto](https://blog.enricodeleo.com/il-cms-in-c-che-non-ho-mai-scritto): Personal essay reflecting on choosing WordPress over writing a CMS in C in 2015, and how that pragmatic tradeoff led to 9,000 signups, an App Store Italia "app of the month" feature, and almost EUR 500k raised with a one-person dev team.
 
+## Academic Research Citing Enrico Deleo
+- [Born Ready, not born governed](https://doi.org/10.7433/s131.2026.12): Maria Cristina Longo and Rosario Faraci (University of Catania), "Born Ready, not born governed: AI Readiness and the governance challenge of AI-native firms", Sinergie Italian Journal of Management, 44(3), 2026, pp. 329-357.
+- Enrico Deleo's role: interviewee and cited source, not an author. The study cites the three essays above and a LinkedIn post on "minimum diff, less moving parts".
+- Context: the study compares Traction Group, which he co-founded, with Bending Spoons.
+
 ## Featured Articles — Technical (blog.enricodeleo.com)
 - [GitIngest: repository GitHub in testo per LLM](https://blog.enricodeleo.com/git-ingest-trasforma-repository-github-in-testo-per-llm): How GitIngest converts GitHub repositories into LLM-readable text to support code analysis, debugging, and automated documentation generation.
 - [NanoPi R76S router tuning with OpenWrt](https://blog.enricodeleo.com/nanopi-r76s-router-2-5gbps-performance-speed-boost): Tuning a NanoPi R76S (Rockchip RK3576) router from 600 Mbps to 2+ Gbps real throughput with OpenWrt, covering IRQ affinity, RPS/XPS, and CPU governor settings.
@@ -81,4 +86,4 @@ system needs to represent his opinions or judgment, not just his technical outpu
 - Keep name formatting consistent as `Enrico Deleo`.
 
 ## Last Updated
-2026-07-07
+2026-12-30

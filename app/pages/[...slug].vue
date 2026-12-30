@@ -39,7 +39,7 @@
 import logoSvg from '~/assets/logo-enrico-deleo.svg?raw'
 
 const route = useRoute()
-const { siteUrl, siteName, personGivenName, personFamilyName, siteDescription, ogImage, profileImage, sameAs, worksFor } = useSiteMeta()
+const { siteUrl, siteName, personGivenName, personFamilyName, siteDescription, ogImage, profileImage, sameAs, worksFor, subjectOf } = useSiteMeta()
 const resolvedRoute = computed(() => resolveContentRoute(route.path))
 
 const { data: page } = await useAsyncData(
@@ -119,6 +119,7 @@ useJsonLd(() => ({
       description: siteDescription,
       sameAs,
       worksFor,
+      subjectOf,
       knowsAbout: [
         'Large Language Models',
         'AI strategy',

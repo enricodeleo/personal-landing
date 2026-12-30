@@ -29,6 +29,10 @@ Ho guidato team tecnologici operanti dal fintech al retail, passando per media e
 
 Come **Fractional CTO**, offro una leadership tecnologica flessibile e strategica senza gravare sull'organico full-time. Questo consente di accedere a competenze senior per guidare progetti critici, costruire team performanti e scalare l'infrastruttura digitale con efficienza. Lavoro fianco a fianco con founder e C-level per allineare le scelte tecnologiche ai KPI, **accelerando il time-to-market** e riducendo rischi di crescita.
 
+### Le mie idee nella ricerca accademica
+
+Uno studio pubblicato nel 2026 su *Sinergie Italian Journal of Management* cita i miei saggi su AI, velocità e giudizio umano. [Leggi la ricerca](https://doi.org/10.7433/s131.2026.12)
+
 ::ContactForm{locale="it"}
 ::
 

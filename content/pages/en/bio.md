@@ -1,13 +1,13 @@
 ---
 title: Bio
 seoTitle: Bio - Enrico Deleo
-description: "The professional story of Enrico Deleo: digital entrepreneur, Fractional CTO, and founder of Traction and AutoCust."
+description: "The professional story of Enrico Deleo: digital entrepreneur, Fractional CTO, and AI Solutions Architect, from early websites to startups and AI."
 slug: bio
 locale: en
 schemaType: AboutPage
 changefreq: monthly
 priority: 0.8
-dateModified: '2026-07-08'
+dateModified: '2026-12-30'
 ---
 
 *Note: my surname is **Deleo**, one word — you may find me searched as "De Leo" or "Di Leo", but this is the correct spelling.*
@@ -52,7 +52,9 @@ In 2022 I served as **interim CTO** of **MVND Holding**, an Italian foodtech gro
 
 In 2025 I collaborated as **Tech Advisor** with **Wash Out**, a scaleup specialized in at-home car washing, designing a logistics optimization algorithm for smarter operator distribution across the territory.
 
-In 2026 I contributed as a case study to academic research on AI readiness in startups, and spoke at **SMAU | Italy RestartsUp** in New York.
+In 2026 my experience with AI in software development became part of a University of Catania study published in *Sinergie Italian Journal of Management*. It examines Traction, which I co-founded, and Bending Spoons, and cites three essays from my blog, including the one on the gap between how fast AI produces code and how well we can understand it. [Read the research](https://doi.org/10.7433/s131.2026.12)
+
+In the same year I spoke at **SMAU | Italy RestartsUp** in New York.
 
 Over the years I have worked with large companies such as **TIM** and **Sparkle**, bringing technology and marketing expertise into enterprise contexts. I also served for several years as a **business coach** for **Boost Your Ideas**, a program promoted by **Lazio Innova S.p.A.**
 
