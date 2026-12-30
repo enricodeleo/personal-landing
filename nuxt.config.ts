@@ -94,6 +94,8 @@ export default defineNuxtConfig({
     public: {
       siteUrl,
       n8nWebhookUrl: process.env.NUXT_PUBLIC_N8N_WEBHOOK_URL || 'https://n8n.enricodeleo.com/webhook-test/enricodeleo-com-newsletter-signup',
+      // Empty by default: the contact form falls back to an email link until this is set
+      n8nContactWebhookUrl: process.env.NUXT_PUBLIC_N8N_CONTACT_WEBHOOK_URL || '',
     }
   },
 

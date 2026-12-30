@@ -248,14 +248,18 @@
                   </p>
                 </div>
 
+                <p v-if="failed" class="text-sm text-red-700 dark:text-red-300" role="alert">
+                  {{ labels.sendError }}
+                </p>
+
                 <!-- Action Buttons -->
                 <div class="flex flex-col gap-3 pt-4">
                   <button
                     type="submit"
-                    :disabled="isSubmitting"
+                    :disabled="submitting"
                     class="w-full rounded-lg bg-blue-600 px-6 py-3 text-white font-medium hover:bg-blue-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
                   >
-                    <span v-if="isSubmitting">{{ labels.sending }}</span>
+                    <span v-if="submitting">{{ labels.sending }}</span>
                     <span v-else>{{ labels.send }}</span>
                   </button>
                   <button
@@ -288,13 +292,20 @@ const props = defineProps({
   locale: {
     type: String,
     default: 'it'
+  },
+  submitting: {
+    type: Boolean,
+    default: false
+  },
+  failed: {
+    type: Boolean,
+    default: false
   }
 })
 
 const emit = defineEmits(['close', 'submit'])
 
 const step = ref(1)
-const isSubmitting = ref(false)
 const labels = computed(() => props.locale === 'en'
   ? {
       close: 'Close',
@@ -321,6 +332,7 @@ const labels = computed(() => props.locale === 'en'
       businessType: 'Business type',
       hybrid: 'Hybrid (B2B + B2C)',
       commercialConsent: 'I consent to receive commercial communications and personalized offers about consulting services *',
+      sendError: 'Your information was not sent. Please try again.',
       sending: 'Sending...',
       send: 'Send information',
       back: 'Back',
@@ -357,6 +369,7 @@ const labels = computed(() => props.locale === 'en'
       businessType: 'Tipologia di Business',
       hybrid: 'Ibrido (B2B + B2C)',
       commercialConsent: 'Acconsento a ricevere comunicazioni commerciali e offerte personalizzate su servizi di consulenza *',
+      sendError: 'Le informazioni non sono state inviate. Riprova.',
       sending: 'Invio in corso...',
       send: 'Invia informazioni',
       back: 'Indietro',
@@ -378,7 +391,7 @@ const formData = ref({
   employees: '',
   revenue: '',
   businessType: '',
-  acceptsCommercial: true // Default true
+  acceptsCommercial: false // GDPR: consent must be an active choice
 })
 
 const errors = ref({
@@ -407,7 +420,7 @@ function closeWithoutSaving() {
     employees: '',
     revenue: '',
     businessType: '',
-    acceptsCommercial: true
+    acceptsCommercial: false
   }
   errors.value = { company: '', website: '', phone: '', commercial: '' }
   emit('close')
@@ -479,8 +492,6 @@ async function handleSubmit() {
     return
   }
 
-  isSubmitting.value = true
-
   // Prepare website URL (prepend https:// if provided)
   const websiteUrl = formData.value.website && formData.value.website.trim() !== ''
     ? `https://${formData.value.website.trim()}`
@@ -502,12 +513,6 @@ async function handleSubmit() {
       businessType: formData.value.businessType?.trim() || ''
     }
   })
-
-  // Reset after a short delay
-  setTimeout(() => {
-    isSubmitting.value = false
-    closeWithoutSaving()
-  }, 500)
 }
 
 // Close on escape key

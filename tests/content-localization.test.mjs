@@ -17,6 +17,11 @@ for (const locale of locales) {
   assert.match(markdown, new RegExp(`locale: ${locale}`), `${file} should declare locale`)
   assert.match(markdown, /description: .+/, `${file} should declare description`)
   assert.match(markdown, /::NewsletterForm/, `${file} should embed the newsletter component`)
+
+  const anchor = locale === 'en' ? 'contact' : 'contatti'
+  assert.match(markdown, new RegExp(`\\]\\(#${anchor}\\)`), `${file} should link the call to action to the contact form`)
+  assert.ok(markdown.indexOf('::ContactForm') > 0, `${file} should embed the contact form`)
+  assert.ok(markdown.indexOf('::ContactForm') < markdown.indexOf('::NewsletterForm'), `${file} should show the contact form before the newsletter`)
 }
 
 for (const locale of locales) {
@@ -49,6 +54,9 @@ assert.match(homePage, /class="flex justify-center"/, 'homepage language switche
 
 const newsletterForm = readFileSync(join(root, 'app/components/NewsletterForm.vue'), 'utf8')
 assert.match(newsletterForm, /class="newsletter-form"/, 'newsletter form should expose a stable root class for Markdown spacing')
+
+const businessInfoModal = readFileSync(join(root, 'app/components/BusinessInfoModal.vue'), 'utf8')
+assert.doesNotMatch(businessInfoModal, /acceptsCommercial: true/, 'marketing consent must never be pre-ticked')
 
 const globalCss = readFileSync(join(root, 'app/assets/css/main.css'), 'utf8')
 assert.match(globalCss, /\.home-page\s+\.newsletter-form\s*\{[\s\S]*margin-bottom:\s*(3rem|4rem)/, 'newsletter embed should leave a larger gap before following content')

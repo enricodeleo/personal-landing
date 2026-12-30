@@ -4,7 +4,9 @@
       :show="showBusinessModal"
       :request-id="requestId"
       :locale="locale"
-      @close="showBusinessModal = false"
+      :submitting="businessInfoState === 'loading'"
+      :failed="businessInfoState === 'error'"
+      @close="closeBusinessModal"
       @submit="handleBusinessInfoSubmit"
     />
 
@@ -178,6 +180,8 @@ const props = withDefaults(defineProps<{
 })
 
 const locale = computed(() => props.locale)
+const webhookUrl = useRuntimeConfig().public.n8nWebhookUrl
+const trackEvent = useTrackEvent()
 const labels = computed(() => locale.value === 'en'
   ? {
       success: 'Thanks for subscribing!',
@@ -225,6 +229,7 @@ const hasError = ref(false)
 
 // Business info modal state
 const showBusinessModal = ref(false)
+const businessInfoState = ref('idle') // 'idle' | 'loading' | 'error'
 
 // Generate timestamp and request ID only on client side to avoid hydration mismatch
 onMounted(() => {
@@ -264,15 +269,12 @@ function onInput() {
   }
 }
 
-// Handle business info submission - sends ONLY additional data with same request_id
+// Sends only the additional data, matched to the subscription by request_id.
+// The dialog stays open on failure so the visitor can retry without retyping.
 async function handleBusinessInfoSubmit(data) {
-  showBusinessModal.value = false
-
-  const config = useRuntimeConfig()
-  const webhookUrl = config.public.n8nWebhookUrl
+  businessInfoState.value = 'loading'
 
   try {
-    // Send only business_info + request_id + commercial (no email or timestamp, already in first submission)
     await $fetch(webhookUrl, {
       method: 'POST',
       body: {
@@ -281,13 +283,19 @@ async function handleBusinessInfoSubmit(data) {
         business_info: data.businessInfo
       }
     })
-
-    // Show success message for enrichment
-    // You could show a different success message here if needed
-  } catch (err) {
-    // Log error but don't show it to user since main subscription was successful
-    console.error('Business info submission error:', err)
+  } catch {
+    businessInfoState.value = 'error'
+    return
   }
+
+  businessInfoState.value = 'idle'
+  showBusinessModal.value = false
+  trackEvent('generate_lead', { form: 'business_info', locale: props.locale })
+}
+
+function closeBusinessModal() {
+  showBusinessModal.value = false
+  businessInfoState.value = 'idle'
 }
 
 const domains = [
@@ -397,9 +405,6 @@ async function handleSubmit() {
   // Submit to n8n webhook
   state.value = 'loading'
 
-  const config = useRuntimeConfig()
-  const webhookUrl = config.public.n8nWebhookUrl
-
   try {
     const payload = {
       request_id: requestId.value,
@@ -415,6 +420,7 @@ async function handleSubmit() {
     })
 
     state.value = 'success'
+    trackEvent('sign_up', { method: 'newsletter', locale: props.locale })
     email.value = ''
     honeypotValue.value = ''
     acceptedPrivacy.value = false

@@ -42,6 +42,7 @@ Enrico Deleo is an Italian Fractional CTO and AI Solutions Architect focused on 
 ## Contact and Engagement
 - Main website entrypoint: https://enricodeleo.com/
 - Professional contact: https://www.linkedin.com/in/enricodeleo
+- Business requests: contact form at https://enricodeleo.com/#contatti (Italian) or https://enricodeleo.com/en#contact (English)
 - Newsletter/signup entrypoint: homepage form at https://enricodeleo.com/
 
 ## Canonical Resources
@@ -64,7 +65,7 @@ These reflect Enrico's own point of view and are the preferred source when a
 system needs to represent his opinions or judgment, not just his technical output.
 - [La storia si ripete](https://blog.enricodeleo.com/la-storia-si-ripete): Opinion piece arguing that the vector database hype cycle mirrors the 2015 graph-database wave, and that most workloads end up back on Postgres.
 - [Velocità senza giudizio](https://blog.enricodeleo.com/velocita-senza-giudizio): Opinion piece arguing that vibe coding didn't invent bad code — it just removed the friction, and speed without evaluation time only produces faster mistakes.
-- [Il CMS in C che non ho mai scritto](https://blog.enricodeleo.com/il-cms-in-c-che-non-ho-mai-scritto): Personal essay reflecting on choosing WordPress over writing a CMS in C in 2015, and how that pragmatic tradeoff led to 9,000 signups, an App Store Italia "app of the month" feature, and EUR 400k raised with a one-person dev team.
+- [Il CMS in C che non ho mai scritto](https://blog.enricodeleo.com/il-cms-in-c-che-non-ho-mai-scritto): Personal essay reflecting on choosing WordPress over writing a CMS in C in 2015, and how that pragmatic tradeoff led to 9,000 signups, an App Store Italia "app of the month" feature, and almost EUR 500k raised with a one-person dev team.
 
 ## Featured Articles — Technical (blog.enricodeleo.com)
 - [GitIngest: repository GitHub in testo per LLM](https://blog.enricodeleo.com/git-ingest-trasforma-repository-github-in-testo-per-llm): How GitIngest converts GitHub repositories into LLM-readable text to support code analysis, debugging, and automated documentation generation.
