@@ -22,10 +22,8 @@ Ho guidato team tecnologici operanti dal fintech al retail, passando per media e
 ### Cosa ottieni quando diventi mio partner
 
 - **Fractional CTO** - governance tecnica, roadmap evolutiva, scaling cloud & DevOps.
-- **AI / LLM Integration** - chatbot RAG, agenti autonomi, analisi predittive.
+- **AI / LLM Integration** - chatbot RAG, agenti autonomi, analisi predittive. L'assistente in chat su questo sito l'ho progettato e sviluppato io.
 - **Tech Coaching & Workshop** - formazione su AI, product-led growth, agile best practice.
-
-L'assistente in chat su questo sito l'ho progettato e sviluppato io.
 
 > Metto in gioco il mio **capitale intellettuale** e la mia reputazione quanto il tuo budget. Dispongo di **1 slot a trimestre**: se ambisci al livello successivo, [scrivimi](#contatti).
 
