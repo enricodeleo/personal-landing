@@ -7,7 +7,7 @@ locale: it
 schemaType: AboutPage
 changefreq: monthly
 priority: 0.8
-dateModified: '2026-12-30'
+dateModified: '2026-12-31'
 ---
 
 *Nota: il mio cognome è **Deleo**, una parola sola — a volte mi si trova cercato come "De Leo" o "Di Leo", ma la grafia corretta è questa.*
@@ -52,7 +52,7 @@ Nel 2022 sono stato **CTO ad interim** di **MVND Holding**, gruppo foodtech ital
 
 Nel 2025 ho collaborato come **Tech Advisor** con **Wash Out**, una scaleup specializzata nel car washing a domicilio, progettando un algoritmo di ottimizzazione logistica per la distribuzione intelligente degli operatori sul territorio.
 
-Nel 2026 la mia esperienza con l'AI nello sviluppo software è entrata in una ricerca dell'Università di Catania, pubblicata su *Sinergie Italian Journal of Management*. Lo studio analizza Traction, che ho co-fondato, e Bending Spoons, e cita tre saggi del mio blog, tra cui quello sul divario tra la velocità con cui l'AI produce codice e la nostra capacità di capirlo. [Leggi la ricerca](https://doi.org/10.7433/s131.2026.12)
+Nel 2026 la mia esperienza con l'AI nello sviluppo software è entrata in una ricerca dell'Università di Catania, pubblicata su *Sinergie Italian Journal of Management*. Lo studio analizza Traction, che ho co-fondato, e Bending Spoons, e cita tre saggi del mio blog, tra cui [quello sul divario](https://blog.enricodeleo.com/velocita-senza-giudizio) tra la velocità con cui l'AI produce codice e la nostra capacità di capirlo. [Leggi la ricerca](https://doi.org/10.7433/s131.2026.12)
 
 Nello stesso anno sono intervenuto a **SMAU | Italy RestartsUp** a New York.
 
