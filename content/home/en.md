@@ -6,7 +6,7 @@ locale: en
 schemaType: ProfilePage
 changefreq: monthly
 priority: 1
-dateModified: '2026-12-30'
+dateModified: '2026-12-31'
 ---
 
 # Fractional CTO & AI Solutions Architect
@@ -31,7 +31,7 @@ As a **Fractional CTO**, I provide flexible, strategic technology leadership wit
 
 ### My ideas in academic research
 
-A study published in 2026 in *Sinergie Italian Journal of Management* cites my essays on AI, speed, and human judgment. [Read the research](https://doi.org/10.7433/s131.2026.12)
+A study published in 2026 in *Sinergie Italian Journal of Management* cites my essays on AI, [speed, and human judgment](https://blog.enricodeleo.com/en/speed-without-judgment). [Read the research](https://doi.org/10.7433/s131.2026.12)
 
 ::ContactForm{locale="en"}
 ::
